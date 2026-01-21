@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Live - Native Speech-to-Speech</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #root {
+            width: 100%;
+            max-width: 800px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <!-- Note: This page requires React to be set up -->
+    <!-- For a quick test without React, see the vanilla JS implementation below -->
+    <script>
+        // Simple message for React setup
+        document.getElementById('root').innerHTML = `
+            <div style="background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                <h1>Gemini Live Component</h1>
+                <p>This page requires React to be set up. To use the LiveComponent.tsx:</p>
+                <ol>
+                    <li>Set up a React project (e.g., using Vite or Create React App)</li>
+                    <li>Install dependencies: <code>npm install react react-dom</code></li>
+                    <li>Copy LiveComponent.tsx to your React project</li>
+                    <li>Import and use: <code>&lt;LiveComponent wsUrl="ws://localhost:8000/api/v1/ws/gemini-live" /&gt;</code></li>
+                </ol>
+                <p><strong>Alternative:</strong> Use the vanilla JavaScript implementation with AudioWorklet directly.</p>
+            </div>
+        `;
+    </script>
+</body>
+</html>
+
+
+
+

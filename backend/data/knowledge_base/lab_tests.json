@@ -1,0 +1,39 @@
+[
+  {
+    "id": "LAB001",
+    "name": "Lipid Profile",
+    "description": "A lipid profile is a blood test that measures cholesterol and triglycerides. It helps assess cardiovascular health and risk of heart disease.",
+    "preparation": "Fasting required for 12 hours before the test. Water is allowed.",
+    "price": 800,
+    "report_time": "24 hours",
+    "sample_type": "Blood"
+  },
+  {
+    "id": "LAB002",
+    "name": "Complete Blood Count (CBC)",
+    "description": "CBC measures various components of blood including red blood cells, white blood cells, and platelets. It helps diagnose anemia, infections, and blood disorders.",
+    "preparation": "No special preparation required",
+    "price": 400,
+    "report_time": "4-6 hours",
+    "sample_type": "Blood"
+  },
+  {
+    "id": "LAB003",
+    "name": "Blood Sugar (Fasting)",
+    "description": "Measures blood glucose levels after fasting. Used to diagnose and monitor diabetes.",
+    "preparation": "Fasting required for 8-12 hours before the test",
+    "price": 150,
+    "report_time": "2-4 hours",
+    "sample_type": "Blood"
+  },
+  {
+    "id": "LAB004",
+    "name": "Thyroid Function Test (TFT)",
+    "description": "Measures thyroid hormone levels to assess thyroid function and diagnose thyroid disorders.",
+    "preparation": "No special preparation required",
+    "price": 1200,
+    "report_time": "24 hours",
+    "sample_type": "Blood"
+  }
+]
+

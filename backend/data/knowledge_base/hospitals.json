@@ -1,0 +1,31 @@
+[
+  {
+    "id": "HOSP001",
+    "name": "Apollo Hospital Indore",
+    "location": "Indore",
+    "address": "123 Main Street, Indore, Madhya Pradesh",
+    "departments": ["Cardiology", "Neurology", "Orthopedics", "General Medicine"],
+    "opd_timings": "9:00 AM - 5:00 PM",
+    "emergency": "24/7",
+    "parking": "Available",
+    "pharmacy": "Available",
+    "pharmacy_timings": "9:00 AM - 5:00 PM (Monday to Saturday), 10:00 AM - 2:00 PM (Sunday)",
+    "cafeteria": "Available",
+    "contact": "+91-731-XXXXXXX"
+  },
+  {
+    "id": "HOSP002",
+    "name": "Apollo Hospital Jaipur",
+    "location": "Jaipur",
+    "address": "456 Hospital Road, Jaipur, Rajasthan",
+    "departments": ["Gynecology", "Pediatrics", "Cardiology", "Dermatology"],
+    "opd_timings": "9:00 AM - 5:00 PM",
+    "emergency": "24/7",
+    "parking": "Available",
+    "pharmacy": "Available",
+    "pharmacy_timings": "9:00 AM - 5:00 PM (Monday to Saturday), 10:00 AM - 2:00 PM (Sunday)",
+    "cafeteria": "Available",
+    "contact": "+91-141-XXXXXXX"
+  }
+]
+

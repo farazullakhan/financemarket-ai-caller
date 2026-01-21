@@ -1,0 +1,285 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apollo-hospital-voice-assistant"
+version = "1.0.0"
+description = "Real-time speech-to-speech voice assistant powered by Google Gemini Live API with RAG integration"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Apollo Hospital", email = "support@apollohospitals.com"}
+]
+keywords = [
+    "voice-assistant",
+    "gemini",
+    "speech-to-speech",
+    "rag",
+    "fastapi",
+    "healthcare",
+    "chatbot"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Healthcare Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Framework :: FastAPI",
+]
+
+# Core dependencies (required for basic functionality)
+dependencies = [
+    # Web Framework
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.24.0",
+    "starlette>=0.38.6",
+    "python-multipart>=0.0.6",
+    
+    # Configuration & Environment
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.1.0",
+    "python-dotenv>=1.0.0",
+    
+    # Google AI & Gemini
+    "google-genai>=0.5.0",
+    "google-generativeai>=0.3.2",
+    "google-adk>=1.20.0",
+    "google-ai-generativelanguage>=0.4.0",
+    "google-api-core>=2.28.1",
+    "google-auth>=2.45.0",
+    "googleapis-common-protos>=1.72.0",
+    
+    # Google Cloud Services
+    "google-cloud-speech>=2.28.0",
+    "google-cloud-texttospeech>=2.33.0",
+    
+    # HTTP & Networking
+    "httpx>=0.28.1",
+    "httpcore>=1.0.9",
+    "httptools>=0.7.1",
+    "requests>=2.32.5",
+    "websockets>=15.0.1",
+    
+    # Audio Processing
+    "gTTS>=2.5.1",
+    "pydub>=0.25.1",
+    "PyAudio>=0.2.14",
+    
+    # Data Processing
+    "numpy>=1.26.4",
+    "pandas>=2.3.3",
+    
+    # Database & Storage
+    "SQLAlchemy>=2.0.23",
+    "PyMySQL>=1.1.0",
+    "mindsdb-sql>=0.21.0",
+    "mindsdb_sdk>=3.0.0",
+    "mindsdb_sql_parser>=0.10.0",
+    "weaviate-client>=4.19.0",
+    
+    # Utilities
+    "python-dateutil>=2.9.0.post0",
+    "pytz>=2025.2",
+    "tzlocal>=5.3.1",
+    "validators>=0.35.0",
+    "beautifulsoup4>=4.14.3",
+    "PyYAML>=6.0.3",
+    
+    # Observability (optional but included)
+    "langfuse>=2.36.2",
+    
+    # Protocol Buffers & gRPC
+    "protobuf>=4.25.8",
+    "proto-plus>=1.27.0",
+    "grpcio>=1.76.0",
+    "grpcio-health-checking>=1.62.3",
+    "grpcio-status>=1.62.3",
+    "grpcio-tools>=1.62.3",
+    
+    # Security & Authentication
+    "cryptography>=46.0.3",
+    "pyasn1>=0.6.1",
+    "pyasn1-modules>=0.4.2",
+    "rsa>=4.9.1",
+    "Authlib>=1.6.6",
+    
+    # Development & Build Tools
+    "setuptools>=80.9.0",
+    "packaging>=23.2",
+    "watchfiles>=1.1.1",
+]
+
+# Optional dependencies for specific features
+[project.optional-dependencies]
+# Full feature set (includes ML models for intent classification)
+full = [
+    "torch>=2.9.1",
+    "transformers>=4.57.3",
+    "tokenizers>=0.22.1",
+    "safetensors>=0.7.0",
+    "tiktoken>=0.5.2",
+    "huggingface-hub>=0.36.0",
+]
+
+# Minimal installation (core functionality only)
+minimal = [
+    # Only essential dependencies - see requirements-minimal.txt for details
+]
+
+# Development dependencies
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "pytest-cov>=4.1.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+    "mypy>=1.5.0",
+    "pre-commit>=3.4.0",
+]
+
+# Testing dependencies
+test = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "pytest-cov>=4.1.0",
+    "httpx>=0.28.1",  # For testing HTTP endpoints
+]
+
+[project.urls]
+Homepage = "https://github.com/apollohospitals/voice-assistant"
+Documentation = "https://github.com/apollohospitals/voice-assistant/blob/main/README.md"
+Repository = "https://github.com/apollohospitals/voice-assistant"
+Issues = "https://github.com/apollohospitals/voice-assistant/issues"
+
+[project.scripts]
+# CLI scripts (if any)
+voice-assistant = "app.main:main"
+
+[tool.setuptools]
+# Package discovery
+packages = ["app"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.yaml", "*.yml", "*.txt", "*.md"]
+
+# Black code formatter configuration
+[tool.black]
+line-length = 100
+target-version = ["py39", "py310", "py311", "py312"]
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | venv
+  | build
+  | dist
+  | __pycache__
+)/
+'''
+
+# Ruff linter configuration
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+select = [
+    "E",  # pycodestyle errors
+    "W",  # pycodestyle warnings
+    "F",  # pyflakes
+    "I",  # isort
+    "B",  # flake8-bugbear
+    "C4", # flake8-comprehensions
+    "UP", # pyupgrade
+]
+ignore = [
+    "E501",  # line too long (handled by black)
+    "B008",  # do not perform function calls in argument defaults
+    "C901",  # too complex
+]
+
+[tool.ruff.per-file-ignores]
+"__init__.py" = ["F401"]  # Allow unused imports in __init__.py
+
+# MyPy type checker configuration
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+disallow_incomplete_defs = false
+check_untyped_defs = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+warn_no_return = true
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = [
+    "google.*",
+    "google.genai.*",
+    "google.adk.*",
+    "google.cloud.*",
+    "mindsdb.*",
+    "weaviate.*",
+    "transformers.*",
+    "torch.*",
+    "pyaudio.*",
+    "gtts.*",
+    "pydub.*",
+]
+ignore_missing_imports = true
+
+# Pytest configuration
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = [
+    "-v",
+    "--strict-markers",
+    "--tb=short",
+]
+markers = [
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+    "integration: marks tests as integration tests",
+    "unit: marks tests as unit tests",
+]
+
+# Coverage configuration
+[tool.coverage.run]
+source = ["app"]
+omit = [
+    "*/tests/*",
+    "*/test_*.py",
+    "*/__pycache__/*",
+    "*/venv/*",
+    "*/virtualenv/*",
+]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "raise AssertionError",
+    "raise NotImplementedError",
+    "if __name__ == .__main__.:",
+    "if TYPE_CHECKING:",
+    "class .*\\bProtocol\\):",
+    "@(abc\\.)?abstractmethod",
+]
+

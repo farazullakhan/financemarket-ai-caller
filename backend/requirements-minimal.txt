@@ -1,0 +1,32 @@
+# Minimal requirements - Core functionality only
+# Use this if you're experiencing dependency resolution issues
+
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-dotenv==1.0.0
+python-multipart==0.0.6
+
+# Gemini (required)
+google-generativeai==0.3.2
+
+# TTS (required for audio)
+google-cloud-texttospeech>=2.32.0,<3.0.0
+gtts==2.5.1  # Fallback TTS
+
+# Core data handling
+pydantic==2.5.2
+pydantic-settings==2.1.0
+httpx==0.25.2
+
+# Optional: Comment out if not needed
+# torch>=2.0.0,<3.0.0  # Only needed for intent classification
+# transformers>=4.35.0,<5.0.0  # Only needed for intent classification
+# langfuse>=2.0.0,<3.0.0  # Only needed for LLM observability
+
+# Database (optional)
+# pymysql==1.1.0
+# sqlalchemy==2.0.23
+
+# WebSocket (optional - for Streamlit WebSocket client)
+# websockets>=12.0,<13.0.0
+

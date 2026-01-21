@@ -1,0 +1,51 @@
+[
+  {
+    "id": "DOC001",
+    "name": "Dr. Rajesh Kumar",
+    "specialization": "Cardiology",
+    "experience": 15,
+    "hospital": "Apollo Hospital Indore",
+    "location": "Indore",
+    "languages": ["Hindi", "English"],
+    "fee": 1500,
+    "available": "Yes",
+    "gender": "Male"
+  },
+  {
+    "id": "DOC002",
+    "name": "Dr. Priya Sharma",
+    "specialization": "Gynecology",
+    "experience": 12,
+    "hospital": "Apollo Hospital Jaipur",
+    "location": "Jaipur",
+    "languages": ["Hindi", "English"],
+    "fee": 1200,
+    "available": "Yes",
+    "gender": "Female"
+  },
+  {
+    "id": "DOC003",
+    "name": "Dr. Amit Patel",
+    "specialization": "Neurology",
+    "experience": 18,
+    "hospital": "Apollo Hospital Indore",
+    "location": "Indore",
+    "languages": ["Hindi", "English", "Gujarati"],
+    "fee": 2000,
+    "available": "Yes",
+    "gender": "Male"
+  },
+  {
+    "id": "DOC004",
+    "name": "Dr. Sunita Reddy",
+    "specialization": "Pediatrics",
+    "experience": 10,
+    "hospital": "Apollo Hospital Jaipur",
+    "location": "Jaipur",
+    "languages": ["Hindi", "English"],
+    "fee": 1000,
+    "available": "Yes",
+    "gender": "Female"
+  }
+]
+

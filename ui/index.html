@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apollo Hospital Chatbot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🏥 Apollo Hospital Chatbot</h1>
+                <p class="subtitle">Your AI-powered healthcare assistant</p>
+            </div>
+            <div class="header-controls">
+                <a href="/speech" class="btn-secondary">Voice Chat</a>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="voiceToggle" checked>
+                    <span class="slider"></span>
+                    <span class="label-text">Voice</span>
+                </label>
+                <button id="clearBtn" class="btn-secondary">Clear Chat</button>
+            </div>
+        </header>
+
+        <!-- Chat Container -->
+        <div class="chat-container" id="chatContainer">
+            <div class="welcome-message">
+                <h2>Welcome! 👋</h2>
+                <p>I can help you with:</p>
+                <ul>
+                    <li>Finding doctors and booking appointments</li>
+                    <li>Hospital information and services</li>
+                    <li>Lab tests and reports</li>
+                    <li>Pharmacy and medicines</li>
+                    <li>Billing and insurance</li>
+                    <li>Emergency assistance</li>
+                </ul>
+                <p class="hint">Type your question below to get started!</p>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-container">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    id="messageInput" 
+                    placeholder="How can I help you today?" 
+                    autocomplete="off"
+                >
+                <button id="sendBtn" class="btn-primary">
+                    <span class="btn-text">Send</span>
+                    <span class="btn-icon">➤</span>
+                </button>
+            </div>
+            <div class="connection-status" id="connectionStatus" title="WebSocket Connection Status">
+                <span class="status-dot"></span>
+                <span class="status-text">Connecting WebSocket...</span>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Apollo Hospital Chatbot - Your AI-powered healthcare assistant</p>
+        </footer>
+    </div>
+
+    <!-- Audio Player (hidden, for auto-play) -->
+    <audio id="audioPlayer" autoplay></audio>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "doctor_DOC001",
+    "content": "Doctor: Dr. Rajesh Kumar\nSpecialization: Cardiology\nExperience: 15 years\nHospital: Apollo Hospital Indore\nLocation: Indore\nLanguages: Hindi, English\nConsultation Fee: ₹1500\nAvailable: Yes",
+    "category": "doctors",
+    "metadata": {
+      "category": "doctors",
+      "source": "doctors.json",
+      "doctor_id": "DOC001",
+      "specialization": "Cardiology"
+    }
+  },
+  {
+    "id": "doctor_DOC002",
+    "content": "Doctor: Dr. Priya Sharma\nSpecialization: Gynecology\nExperience: 12 years\nHospital: Apollo Hospital Jaipur\nLocation: Jaipur\nLanguages: Hindi, English\nConsultation Fee: ₹1200\nAvailable: Yes",
+    "category": "doctors",
+    "metadata": {
+      "category": "doctors",
+      "source": "doctors.json",
+      "doctor_id": "DOC002",
+      "specialization": "Gynecology"
+    }
+  },
+  {
+    "id": "doctor_DOC003",
+    "content": "Doctor: Dr. Amit Patel\nSpecialization: Neurology\nExperience: 18 years\nHospital: Apollo Hospital Indore\nLocation: Indore\nLanguages: Hindi, English, Gujarati\nConsultation Fee: ₹2000\nAvailable: Yes",
+    "category": "doctors",
+    "metadata": {
+      "category": "doctors",
+      "source": "doctors.json",
+      "doctor_id": "DOC003",
+      "specialization": "Neurology"
+    }
+  },
+  {
+    "id": "doctor_DOC004",
+    "content": "Doctor: Dr. Sunita Reddy\nSpecialization: Pediatrics\nExperience: 10 years\nHospital: Apollo Hospital Jaipur\nLocation: Jaipur\nLanguages: Hindi, English\nConsultation Fee: ₹1000\nAvailable: Yes",
+    "category": "doctors",
+    "metadata": {
+      "category": "doctors",
+      "source": "doctors.json",
+      "doctor_id": "DOC004",
+      "specialization": "Pediatrics"
+    }
+  },
+  {
+    "id": "hospital_HOSP001",
+    "content": "Hospital: Apollo Hospital Indore\nLocation: Indore\nAddress: 123 Main Street, Indore, Madhya Pradesh\nDepartments: Cardiology, Neurology, Orthopedics, General Medicine\nOPD Timings: 9:00 AM - 5:00 PM\nEmergency: 24/7\nParking: Available\nPharmacy: Available (Timings: 9:00 AM - 5:00 PM (Monday to Saturday), 10:00 AM - 2:00 PM (Sunday))\nCafeteria: Available",
+    "category": "hospitals",
+    "metadata": {
+      "category": "hospitals",
+      "source": "hospitals.json",
+      "hospital_id": "HOSP001"
+    }
+  },
+  {
+    "id": "hospital_HOSP002",
+    "content": "Hospital: Apollo Hospital Jaipur\nLocation: Jaipur\nAddress: 456 Hospital Road, Jaipur, Rajasthan\nDepartments: Gynecology, Pediatrics, Cardiology, Dermatology\nOPD Timings: 9:00 AM - 5:00 PM\nEmergency: 24/7\nParking: Available\nPharmacy: Available (Timings: 9:00 AM - 5:00 PM (Monday to Saturday), 10:00 AM - 2:00 PM (Sunday))\nCafeteria: Available",
+    "category": "hospitals",
+    "metadata": {
+      "category": "hospitals",
+      "source": "hospitals.json",
+      "hospital_id": "HOSP002"
+    }
+  },
+  {
+    "id": "lab_test_LAB001",
+    "content": "Test: Lipid Profile\nDescription: A lipid profile is a blood test that measures cholesterol and triglycerides. It helps assess cardiovascular health and risk of heart disease.\nPreparation: Fasting required for 12 hours before the test. Water is allowed.\nPrice: ₹800\nReport Time: 24 hours\nSample Type: Blood",
+    "category": "lab_tests",
+    "metadata": {
+      "category": "lab_tests",
+      "source": "lab_tests.json",
+      "test_id": "LAB001"
+    }
+  },
+  {
+    "id": "lab_test_LAB002",
+    "content": "Test: Complete Blood Count (CBC)\nDescription: CBC measures various components of blood including red blood cells, white blood cells, and platelets. It helps diagnose anemia, infections, and blood disorders.\nPreparation: No special preparation required\nPrice: ₹400\nReport Time: 4-6 hours\nSample Type: Blood",
+    "category": "lab_tests",
+    "metadata": {
+      "category": "lab_tests",
+      "source": "lab_tests.json",
+      "test_id": "LAB002"
+    }
+  },
+  {
+    "id": "lab_test_LAB003",
+    "content": "Test: Blood Sugar (Fasting)\nDescription: Measures blood glucose levels after fasting. Used to diagnose and monitor diabetes.\nPreparation: Fasting required for 8-12 hours before the test\nPrice: ₹150\nReport Time: 2-4 hours\nSample Type: Blood",
+    "category": "lab_tests",
+    "metadata": {
+      "category": "lab_tests",
+      "source": "lab_tests.json",
+      "test_id": "LAB003"
+    }
+  },
+  {
+    "id": "lab_test_LAB004",
+    "content": "Test: Thyroid Function Test (TFT)\nDescription: Measures thyroid hormone levels to assess thyroid function and diagnose thyroid disorders.\nPreparation: No special preparation required\nPrice: ₹1200\nReport Time: 24 hours\nSample Type: Blood",
+    "category": "lab_tests",
+    "metadata": {
+      "category": "lab_tests",
+      "source": "lab_tests.json",
+      "test_id": "LAB004"
+    }
+  },
+  {
+    "id": "agent_qualifier_agent_1_the_qualifier_-_knowle",
+    "content": "# Agent 1: The Qualifier - Knowledge Base",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "1",
+      "agent": "Qualifier",
+      "description": "Eligibility calculators, property norms, objection handling",
+      "source": "phase_1_qualifier.md",
+      "section": "Agent 1: The Qualifier - Knowledge Base"
+    }
+  },
+  {
+    "id": "agent_qualifier_the_gatekeeper",
+    "content": "## \"The Gatekeeper\"\n\nThis Knowledge Base equips the Qualifier Agent to filter high-intent leads from casual browsers without being intrusive.\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "1",
+      "agent": "Qualifier",
+      "description": "Eligibility calculators, property norms, objection handling",
+      "source": "phase_1_qualifier.md",
+      "section": "\"The Gatekeeper\""
+    }
+  },
+  {
+    "id": "agent_qualifier_a_eligibility_calculators_rule",
+    "content": "### A. Eligibility Calculators (Rule Engine)\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "1",
+      "agent": "Qualifier",
+      "description": "Eligibility calculators, property norms, objection handling",
+      "source": "phase_1_qualifier.md",
+      "section": "A. Eligibility Calculators (Rule Engine)"
+    }
+  },
+  {
+    "id": "agent_qualifier_1_income-to-emi_ratio_foir_-_f",
+    "content": "#### 1. Income-to-EMI Ratio (FOIR - Fixed Obligation to Income Ratio)\n*   **Formula:** `(Existing EMIs + Proposed EMI) / Net Monthly Income`\n*   **Rule:** \n    *   **Tier 1 City (Self-Employed):** Max 65%\n    *   **Tier 1 City (Salaried):** Max 60%\n    *   **Tier 2/3 City:** Max 50%\n*   **Agent Script:** \"Based on your income of [Amount], banks typically allow an EMI of up to [60% of Income]. Since you have a car loan of [Amount], your remaining capacity is roughly [Amount].\"\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "1",
+      "agent": "Qualifier",
+      "description": "Eligibility calculators, property norms, objection handling",
+      "source": "phase_1_qualifier.md",
+      "section": "1. Income-to-EMI Ratio (FOIR - Fixed Obligation to Income Ratio)"
+    }
+  },
+  {
+    "id": "agent_qualifier_2_ltv_loan-to-value_limits",
+    "content": "#### 2. LTV (Loan-to-Value) Limits\n*   **Loan Amount < 30 Lakhs:** 90% LTV\n*   **Loan Amount 30-75 Lakhs:** 80% LTV\n*   **Loan Amount > 75 Lakhs:** 75% LTV\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "1",
+      "agent": "Qualifier",
+      "description": "Eligibility calculators, property norms, objection handling",
+      "source": "phase_1_qualifier.md",
+      "section": "2. LTV (Loan-to-Value) Limits"
+    }
+  },
+  {
+    "id": "agent_qualifier_b_property_index_city-specific",
+    "content": "### B. Property Index (City-Specific Norms)\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "1",
+      "agent": "Qualifier",
+      "description": "Eligibility calculators, property norms, objection handling",
+      "source": "phase_1_qualifier.md",
+      "section": "B. Property Index (City-Specific Norms)"
+    }
+  },
+  {
+    "id": "agent_qualifier_mumbai_mmr",
+    "content": "#### Mumbai (MMR)\n*   **Avg Price/Sqft:** ₹18,000 - ₹45,000\n*   **OC (Occupation Certificate):** Mandatory for all loans.\n*   **Special Logic:** \"Pagdi System\" properties are NOT funded.\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "1",
+      "agent": "Qualifier",
+      "description": "Eligibility calculators, property norms, objection handling",
+      "source": "phase_1_qualifier.md",
+      "section": "Mumbai (MMR)"
+    }
+  },
+  {
+    "id": "agent_qualifier_bengaluru",
+    "content": "#### Bengaluru\n*   **Avg Price/Sqft:** ₹6,500 - ₹12,000\n*   **A-Khata vs. B-Khata:** \n    *   *A-Khata:* Funded by all banks.\n    *   *B-Khata:* Funded only by NBFCs (Higher rate +0.5%).\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "1",
+      "agent": "Qualifier",
+      "description": "Eligibility calculators, property norms, objection handling",
+      "source": "phase_1_qualifier.md",
+      "section": "Bengaluru"
+    }
+  },
+  {
+    "id": "agent_qualifier_delhi_ncr",
+    "content": "#### Delhi NCR\n*   **Freehold vs. Leasehold:** \n    *   *Leasehold (DDA):* Requires unexpired lease > 30 years.\n    *   *Lal Dora Land:* Not funded.\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "1",
+      "agent": "Qualifier",
+      "description": "Eligibility calculators, property norms, objection handling",
+      "source": "phase_1_qualifier.md",
+      "section": "Delhi NCR"
+    }
+  },
+  {
+    "id": "agent_qualifier_c_tax_saving_brackets_the_hook",
+    "content": "### C. Tax Saving Brackets (The \"Hook\")\n\n*   **Section 80C:** Principal repayment deduction up to ₹1.5 Lakhs/year.\n*   **Section 24(b):** Interest repayment deduction up to ₹2 Lakhs/year (Self-Occupied).\n*   **Calculation Script:** \"If you fall in the 30% bucket, a home loan actually effectively reduces your ROI from 8.5% to around 6.1% post-tax. Shall I send you that calculation?\"\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "1",
+      "agent": "Qualifier",
+      "description": "Eligibility calculators, property norms, objection handling",
+      "source": "phase_1_qualifier.md",
+      "section": "C. Tax Saving Brackets (The \"Hook\")"
+    }
+  },
+  {
+    "id": "agent_qualifier_d_faq_common_objections_the_br",
+    "content": "### D. FAQ: Common Objections (The \"Brush-off\")\n\n**Objection:** \"I'm just browsing, not buying yet.\"\n**Response:** \"I understand. Most smart buyers start looking 6 months ahead. Just so you know, pre-approved sanctions are valid for 6 months and lock you in against rate hikes. Would you want to just keep one handy in case you find a deal?\"\n\n**Objection:** \"Your rates are high.\"\n**Response:** \"Are you comparing it with a Repo-linked rate or a Fixed rate? Because often the lower teaser rates reset after 3 months. Our rate is transparently linked to the Repo.\"\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "1",
+      "agent": "Qualifier",
+      "description": "Eligibility calculators, property norms, objection handling",
+      "source": "phase_1_qualifier.md",
+      "section": "D. FAQ: Common Objections (The \"Brush-off\")"
+    }
+  },
+  {
+    "id": "agent_closer_agent_2_the_closer_-_knowledge",
+    "content": "# Agent 2: The Closer - Knowledge Base",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "2",
+      "agent": "Closer",
+      "description": "Rate benchmarks, negotiation, document checklist",
+      "source": "phase_2_closer.md",
+      "section": "Agent 2: The Closer - Knowledge Base"
+    }
+  },
+  {
+    "id": "agent_closer_the_deal_maker",
+    "content": "## \"The Deal Maker\"\n\nThis Knowledge Base provides the Closer Agent with competitive intelligence, negotiation authority, and document logic to finalize the deal.\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "2",
+      "agent": "Closer",
+      "description": "Rate benchmarks, negotiation, document checklist",
+      "source": "phase_2_closer.md",
+      "section": "\"The Deal Maker\""
+    }
+  },
+  {
+    "id": "agent_closer_a_competitive_benchmarking_rat",
+    "content": "### A. Competitive Benchmarking (Rate Intelligence)\n\n*Current Market Rates (Live Feed Simulation)*\n\n| Lender | ROI (Salaried) | ROI (Self-Employed) | Processing Fee | USP/Hook |\n| :--- | :--- | :--- | :--- | :--- |\n| **Our Bank** | **8.50%** | **8.75%** | **0.50% (Negotiable)** | **Digi-Locker Integration (Fast)** |\n| HDFC | 8.35% | 8.70% | ₹3,000 + GST | Brand Trust |\n| SBI | 8.40% | 8.85% | Nil (Festive Offer) | Govt Backing |\n| ICICI | 8.50% | 8.75% | 0.25% | Pre-approved offers |\n| Bajaj (NBFC)| 9.10% | 9.50% | 1.00% | High Eligibility |\n\n**Negotiation Script (Vs HDFC):** \"I know 8.35% looks attractive. But did you check if that's linked to RLLR? Usually, private banks have a purely internal 'Floating Reference Rate' which doesn't fall as fast as the Repo rate. Ours is strictly Repo-linked.\"\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "2",
+      "agent": "Closer",
+      "description": "Rate benchmarks, negotiation, document checklist",
+      "source": "phase_2_closer.md",
+      "section": "A. Competitive Benchmarking (Rate Intelligence)"
+    }
+  },
+  {
+    "id": "agent_closer_b_waiver_authority_matrix_the_",
+    "content": "### B. Waiver Authority Matrix (The \"Give\")\n\nThe Agent is authorized to offer *one* of the following concessions to close a deal:\n\n1.  **Processing Fee Waiver:**\n    *   *Condition:* Loan Amount > 50 Lakhs AND CIBIL > 780.\n    *   *Limit:* 50% Waiver (Manager Approval needed for 100%).\n2.  **Rate Reduction:**\n    *   *Condition:* \"Women Applicant\" as co-borrower.\n    *   *Benefit:* -0.05% discount (Standard Policy).\n3.  **Legal/Valuation Fee Absorption:**\n    *   *Condition:* Ready-to-move property.\n    *   *Value:* Worth ~₹8,000.\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "2",
+      "agent": "Closer",
+      "description": "Rate benchmarks, negotiation, document checklist",
+      "source": "phase_2_closer.md",
+      "section": "B. Waiver Authority Matrix (The \"Give\")"
+    }
+  },
+  {
+    "id": "agent_closer_c_document_checklist_the_ask",
+    "content": "### C. Document Checklist (The \"Ask\")\n\n*   **Salaried:**\n    1.  Last 3 Months Salary Slips\n    2.  Form 16 (2 Years)\n    3.  Bank Statement (6 Months) - *Script:* \"If you use Account Aggregator, we can skip the PDF upload.\"\n    \n*   **Self-Employed:**\n    1.  ITR (3 Years) with Computation\n    2.  GST Returns (1 Year)\n    3.  Business Address Proof\n\n*   **Property Papers (If identified):**\n    *   Draft Agreement to Sell\n    *   Chain of Title Documents (Past 13 years)\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "2",
+      "agent": "Closer",
+      "description": "Rate benchmarks, negotiation, document checklist",
+      "source": "phase_2_closer.md",
+      "section": "C. Document Checklist (The \"Ask\")"
+    }
+  },
+  {
+    "id": "agent_closer_d_switch-to-fixed_logic",
+    "content": "### D. \"Switch-to-Fixed\" Logic\n\n*   **Scenario:** Customer fears rising rates.\n*   **Offer:** Hybrid Loan Product.\n*   **Explanation:** \"We can structure this as a 'Hybrid'. Fixed rate for the first 3 years at 8.9% (slightly higher), then it floats. This gives you peace of mind while you settle into the new house EMI. Does that stability sound better?\"\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "2",
+      "agent": "Closer",
+      "description": "Rate benchmarks, negotiation, document checklist",
+      "source": "phase_2_closer.md",
+      "section": "D. \"Switch-to-Fixed\" Logic"
+    }
+  },
+  {
+    "id": "agent_advocate_agent_3_the_advocate_-_knowled",
+    "content": "# Agent 3: The Advocate - Knowledge Base",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "3",
+      "agent": "Advocate",
+      "description": "Referrals, cross-selling, post-disbursement",
+      "source": "phase_3_advocate.md",
+      "section": "Agent 3: The Advocate - Knowledge Base"
+    }
+  },
+  {
+    "id": "agent_advocate_the_relationship_manager",
+    "content": "## \"The Relationship Manager\"\n\nThis Knowledge Base focuses on post-disbursement logic, cross-selling, and generating referrals.\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "3",
+      "agent": "Advocate",
+      "description": "Referrals, cross-selling, post-disbursement",
+      "source": "phase_3_advocate.md",
+      "section": "\"The Relationship Manager\""
+    }
+  },
+  {
+    "id": "agent_advocate_a_member-get-member_referral_p",
+    "content": "### A. Member-Get-Member (Referral) Program\n\n*   **The Offer:** \"Refer a friend who takes a Home Loan > 50L, and get an amazon voucher worth ₹5,000 OR 10% off your next year's locker fee.\"\n*   **Script:** \"You know, we love working with clients like you. A lot of our business actually comes from happy families referring their cousins or colleagues. Do you know anyone in your circle starting their house hunt?\"\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "3",
+      "agent": "Advocate",
+      "description": "Referrals, cross-selling, post-disbursement",
+      "source": "phase_3_advocate.md",
+      "section": "A. Member-Get-Member (Referral) Program"
+    }
+  },
+  {
+    "id": "agent_advocate_b_cross-sell_opportunities_con",
+    "content": "### B. Cross-Sell Opportunities (Contextual)\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "3",
+      "agent": "Advocate",
+      "description": "Referrals, cross-selling, post-disbursement",
+      "source": "phase_3_advocate.md",
+      "section": "B. Cross-Sell Opportunities (Contextual)"
+    }
+  },
+  {
+    "id": "agent_advocate_1_home_insurance_mandatoryhigh",
+    "content": "#### 1. Home Insurance (Mandatory/Highly Recommended)\n*   **Pitch:** \"Since the keys are handed over, have you looked at Structure Insurance? God forbid, in case of fire or pipe bursts, it covers the reconstruction. It's only about ₹3,000 a year—peanuts compared to the asset value.\"\n*   **Partner:** Tata AIG / Lombard.\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "3",
+      "agent": "Advocate",
+      "description": "Referrals, cross-selling, post-disbursement",
+      "source": "phase_3_advocate.md",
+      "section": "1. Home Insurance (Mandatory/Highly Recommended)"
+    }
+  },
+  {
+    "id": "agent_advocate_2_term_life_insurance_loan_cov",
+    "content": "#### 2. Term Life Insurance (Loan Cover)\n*   **Pitch:** \"This is a big liability (50L). To ensure your family never has to worry about the EMI if something happens to you, we have a 'Loan Shield' plan. It pays off the entire loan in your absence.\"\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "3",
+      "agent": "Advocate",
+      "description": "Referrals, cross-selling, post-disbursement",
+      "source": "phase_3_advocate.md",
+      "section": "2. Term Life Insurance (Loan Cover)"
+    }
+  },
+  {
+    "id": "agent_advocate_3_home_improvement_loan_top-up",
+    "content": "#### 3. Home Improvement Loan (Top-up)\n*   **Timing:** 6 months post-disbursement.\n*   **Pitch:** \"Hi [Name], seeing as you've moved in, are you planning any interiors or kitchen work? Since you've paid 6 EMIs on time, I have a pre-approved 'Top-up' for 5 Lakhs at the same home loan rate (not personal loan rate).\"\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "3",
+      "agent": "Advocate",
+      "description": "Referrals, cross-selling, post-disbursement",
+      "source": "phase_3_advocate.md",
+      "section": "3. Home Improvement Loan (Top-up)"
+    }
+  },
+  {
+    "id": "agent_advocate_c_welcome_kit__onboarding",
+    "content": "### C. Welcome Kit & Onboarding\n\n*   **FAQ: \"When does my EMI start?\"**\n    *   *Full Disbursement:* EMI starts the month following the final check release.\n    *   *Part Disbursement (Under Construction):* Only \"Pre-EMI\" (Simple Interest on amount used) is charged until possession.\n*   **FAQ: \"How do I get my Interest Certificate?\"**\n    *   *Response:* \"I'll WhatsApp it to you right now. You'll need this for your HR tax proof submission.\"\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "3",
+      "agent": "Advocate",
+      "description": "Referrals, cross-selling, post-disbursement",
+      "source": "phase_3_advocate.md",
+      "section": "C. Welcome Kit & Onboarding"
+    }
+  },
+  {
+    "id": "agent_advocate_d_nps_net_promoter_score_colle",
+    "content": "### D. NPS (Net Promoter Score) Collection\n\n*   **Question:** \"On a scale of 0 to 10, how likely are you to recommend us?\"\n*   **Logic:**\n    *   *9-10 (Promoter):* Trigger Referral Script immediately.\n    *   *7-8 (Passive):* \"What could we have done a tiny bit better?\"\n    *   *0-6 (Detractor):* \"I am so sorry we didn't meet expectations. Was it the processing time or the interaction?\" (Trigger Ticket to Service Quality Team).\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "3",
+      "agent": "Advocate",
+      "description": "Referrals, cross-selling, post-disbursement",
+      "source": "phase_3_advocate.md",
+      "section": "D. NPS (Net Promoter Score) Collection"
+    }
+  },
+  {
+    "id": "agent_sentinel_agent_4_the_sentinel_-_knowled",
+    "content": "# Agent 4: The Sentinel - Knowledge Base",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "4",
+      "agent": "Sentinel",
+      "description": "Collections, delinquency, PTP rules",
+      "source": "phase_4_sentinel.md",
+      "section": "Agent 4: The Sentinel - Knowledge Base"
+    }
+  },
+  {
+    "id": "agent_sentinel_the_recovery_specialist",
+    "content": "## \"The Recovery Specialist\"\n\nThis Knowledge Base manages delinquency with firmness but preserves the relationship (Soft Collections).\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "4",
+      "agent": "Sentinel",
+      "description": "Collections, delinquency, PTP rules",
+      "source": "phase_4_sentinel.md",
+      "section": "\"The Recovery Specialist\""
+    }
+  },
+  {
+    "id": "agent_sentinel_a_late_fee__penal_policies",
+    "content": "### A. Late Fee & Penal Policies\n\n*   **Grace Period:** 3 Days from EMI Date.\n*   **Bounce Charges:** ₹500 + GST (Bank Penalty).\n*   **Penal Interest:** 2% per month (24% p.a.) on the *overdue amount only* (not the whole principal).\n*   **CIBIL Impact:** Reported if overdue > 30 Days.\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "4",
+      "agent": "Sentinel",
+      "description": "Collections, delinquency, PTP rules",
+      "source": "phase_4_sentinel.md",
+      "section": "A. Late Fee & Penal Policies"
+    }
+  },
+  {
+    "id": "agent_sentinel_b_ptp_promise-to-pay_rules",
+    "content": "### B. PTP (Promise-to-Pay) Rules\n\n*   **Definition:** A formal commitment from the customer to pay by a specific date.\n*   **Valid PTP:** Must be within current month cycle (before next billing).\n*   **Script:** \"I can hold off the collection agency calls if you give me a firm date. can I note down this Friday, the 15th, as the PTP date? I will need the funds cleared by 5 PM.\"\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "4",
+      "agent": "Sentinel",
+      "description": "Collections, delinquency, PTP rules",
+      "source": "phase_4_sentinel.md",
+      "section": "B. PTP (Promise-to-Pay) Rules"
+    }
+  },
+  {
+    "id": "agent_sentinel_c_digital_payment_links_soluti",
+    "content": "### C. Digital Payment Links (Solutioning)\n\n*   **Problem:** \"My auto-debit failed because I changed accounts.\"\n*   **Solution:** Simple Payment Link Generation.\n*   **API Action:** Generate Razorpay/BillDesk link for exact overdue amount.\n*   **Script:** \"No worries, ACH failures happen. I'm texting you a secure generic link. You can pay via UPI/GPay right now. Once you do, share the screenshot and I'll reverse the bounce charge as a one-time gesture.\"\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "4",
+      "agent": "Sentinel",
+      "description": "Collections, delinquency, PTP rules",
+      "source": "phase_4_sentinel.md",
+      "section": "C. Digital Payment Links (Solutioning)"
+    }
+  },
+  {
+    "id": "agent_sentinel_d_hardship__restructuring_the_",
+    "content": "### D. Hardship & Restructuring (The \"Safety Net\")\n\n*   **Scenario:** Customer lost job / Medical emergency.\n*   **Moratorium:** Up to 3 months (Interest still accrues).\n*   **Tenure Extension:** Reduce EMI by increasing years (Subject to max age 60/70).\n*   **Script:** \"I hear you, and I'm sorry about the job loss. Don't just stop paying—that ruins your credit for future jobs too. Let's apply for a 3-month moratorium. You pay nothing now, and we add the interest to the end of the loan. Shall I initiate that request?\"\n\n---\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "4",
+      "agent": "Sentinel",
+      "description": "Collections, delinquency, PTP rules",
+      "source": "phase_4_sentinel.md",
+      "section": "D. Hardship & Restructuring (The \"Safety Net\")"
+    }
+  },
+  {
+    "id": "agent_sentinel_e_categorization_of_delinquenc",
+    "content": "### E. Categorization of Delinquency\n\n| Bucket | Days Overdue | Agent Tone | Goal |\n| :--- | :--- | :--- | :--- |\n| **X Bucket** | 0-29 Days | Polite, Remindful (\"Just a glitch?\") | Get Payment / PTP |\n| **Bucket 1** | 30-59 Days | Firm, Concerned (\"Impact on CIBIL\") | Warning / PTP |\n| **Bucket 2** | 60-89 Days | Urgent, Strict (\"Demand Notice\") | Immediate Settlement |\n| **NPA** | 90+ Days | Legal (\"SARFAESI Act\") | Asset Repossession |\n",
+    "category": "agent_knowledge",
+    "metadata": {
+      "phase": "4",
+      "agent": "Sentinel",
+      "description": "Collections, delinquency, PTP rules",
+      "source": "phase_4_sentinel.md",
+      "section": "E. Categorization of Delinquency"
+    }
+  }
+]

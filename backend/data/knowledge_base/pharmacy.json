@@ -1,0 +1,25 @@
+[
+  {
+    "id": "PHARM001",
+    "hospital": "Apollo Hospital Indore",
+    "location": "Indore",
+    "pharmacy_name": "Apollo Pharmacy",
+    "timings": "9:00 AM - 5:00 PM (Monday to Saturday)",
+    "sunday_timings": "10:00 AM - 2:00 PM",
+    "availability": "Available",
+    "services": ["Prescription medicines", "Over-the-counter medicines", "Medical supplies"],
+    "contact": "Available at hospital reception"
+  },
+  {
+    "id": "PHARM002",
+    "hospital": "Apollo Hospital Jaipur",
+    "location": "Jaipur",
+    "pharmacy_name": "Apollo Pharmacy",
+    "timings": "9:00 AM - 5:00 PM (Monday to Saturday)",
+    "sunday_timings": "10:00 AM - 2:00 PM",
+    "availability": "Available",
+    "services": ["Prescription medicines", "Over-the-counter medicines", "Medical supplies"],
+    "contact": "Available at hospital reception"
+  }
+]
+

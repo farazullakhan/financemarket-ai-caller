@@ -1,0 +1,16 @@
+# Env
+.env
+.env.local
+.env.*
+
+# Build
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/

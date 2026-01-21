@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankBazaar - Qualifier Agent</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/speech-styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1>🎤 BankBazaar Eligibility Specialist</h1>
+                <p class="subtitle">"The Gatekeeper" - Check your loan eligibility instantly</p>
+            </div>
+            <div class="header-controls">
+                <a href="/" class="btn-secondary">Home</a>
+                <button id="clearBtn" class="btn-secondary">Clear Chat</button>
+            </div>
+        </header>
+
+        <div class="chat-container" id="chatContainer">
+            <div class="welcome-message">
+                <h2>Welcome! 👋</h2>
+                <p>I am your BankBazaar Qualifier. I can help you with:</p>
+                <ul>
+                    <li>Checking Loan Eligibility (FOIR Calculation)</li>
+                    <li>Understanding Loan-to-Value (LTV) limits</li>
+                    <li>City-specific property norms (Mumbai, Delhi, Bangalore)</li>
+                    <li>Tax saving benefits (Sec 80C, 24b)</li>
+                </ul>
+                <p class="hint">Click the microphone button to start checking your eligibility.</p>
+                <p class="hint" style="font-size: 0.85em; color: #666; margin-top: 5px;">💡 Tip: Have your income
+                    details handy.</p>
+            </div>
+        </div>
+
+        <div class="input-container">
+            <div class="voice-controls">
+                <button id="micButton" class="mic-button">
+                    <span class="mic-icon">🎤</span>
+                    <span class="mic-label">Click to Speak</span>
+                </button>
+                <div class="recording-status" id="recordingStatus">
+                    <span class="status-indicator"></span>
+                    <span class="status-text">Ready</span>
+                </div>
+            </div>
+            <div class="connection-status" id="connectionStatus">
+                <span class="status-dot"></span>
+                <span class="status-text">Connecting...</span>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>BankBazaar Voice Agent - Powered by Gemini Live API</p>
+        </footer>
+    </div>
+
+    <!-- Agent Configuration -->
+    <script>
+        window.AGENT_ID = 'qualifier';
+    </script>
+
+    <!-- Permission Notification Popup -->
+    <div id="permissionPopup" class="permission-popup">
+        <div class="permission-popup-content">
+            <div class="permission-popup-header">
+                <h3>🎤 Enable Microphone & Audio</h3>
+                <button id="closePermissionPopup" class="permission-popup-close">&times;</button>
+            </div>
+            <div class="permission-popup-body">
+                <p>To use the voice chat, please:</p>
+                <ol>
+                    <li>
+                        <strong>Allow Microphone Access</strong>
+                        <p class="permission-hint">Click "Allow" when your browser asks for microphone permission</p>
+                    </li>
+                    <li>
+                        <strong>Enable Audio Playback</strong>
+                        <p class="permission-hint">Click anywhere on the page to enable audio output</p>
+                    </li>
+                </ol>
+                <div class="permission-status">
+                    <div id="micPermissionStatus" class="permission-status-item">
+                        <span class="permission-icon">🎤</span>
+                        <span class="permission-text">Microphone: <span id="micStatusText">Checking...</span></span>
+                    </div>
+                    <div id="audioPermissionStatus" class="permission-status-item">
+                        <span class="permission-icon">🔊</span>
+                        <span class="permission-text">Audio: <span id="audioStatusText">Click to enable</span></span>
+                    </div>
+                </div>
+                <button id="testMicButton" class="btn-primary" style="margin-top: 15px; width: 100%;">
+                    Test Microphone
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/multi-agent-app.js"></script>
+</body>
+
+</html>
